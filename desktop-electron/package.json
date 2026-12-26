@@ -1,0 +1,15 @@
+{
+  "name": "electron-pos-printer-bridge",
+  "version": "1.0.0",
+  "description": "Secure Electron.js Desktop POS & Silent Thermal Printer Bridge",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": ["electron", "pos", "thermal-printer", "offline-first", "desktop"],
+  "author": "Syed Naim Ul Hassan",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
